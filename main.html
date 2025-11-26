@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My new Website I guess</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+          rel="stylesheet">
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css">
+</head>
+<body>
+<!-- Header Section-->
+<section class="header">
+    <nav>
+        <a href="index.html"><img src="Images/New_Logo.png"></a>
+        <div class="nav-links" id="navLinks">
+            <i class="fa fa-times" onclick="hideMenu()"></i>
+            <ul>
+                <li><a href="#first-section">MENTAL HEALTH</a></li>
+                <li><a href="#second-section">CURRENT PROBLEM</a></li>
+                <li><a href="#third-section">PANDEMIC</a></li>
+                <li><a href="#fourth-section">BARRIERS</a></li>
+                <li><a href="#fifth-section">POTENTIAL SOLUTION</a></li>
+                <li><a href="#sixth-section">WORKS CITED</a></li>
+            </ul>
+        </div>
+        <i class="fa fa-bars" onclick="showMenu()"></i>
+    </nav>
+
+    <div class="text-box">
+        <h1>Let's take a look at the Mental Health of College Students</h1>
+        <p>Scroll down to read and learn more</p>
+        <a href="#first-section" class="hero-btn">
+            Start Here
+        </a>
+    </div>
+</section>
+<section id="first-section">
+
+
+    <!-- Javascript to toggle menu on smaller screen sizes -->
+    <script>
+        var navLinks = document.getElementById("navLinks");
+
+        function showMenu() {
+            navLinks.style.right = "0";
+        }
+
+        function hideMenu() {
+            navLinks.style.right = "-200px";
+        }
+    </script>
+</section>
+
+<!-- "Defining Mental Health" Section-->
+
+<section class="about-us">
+    <div class="row">
+        <div class="about-col">
+            <h1>Defining Mental Health</h1>
+            <p>The CDC defines mental health as <b>"the component of behavioral
+                health that includes our emotional, psychological, and social wellbeing"</b>.
+            </p>
+
+            <p>
+                The CDC is very specific that mental health may be affected even <b>without</b> an
+                underlying mental health condition.
+            </p>
+            <a href="https://www.cdc.gov/mental-health/about/?CDC_AAref_Val=https://www.cdc.gov/mentalhealth/learn/index.htm" class="hero-btn red-btn" target="_blank">LEARN MORE</a>
+        </div>
+        <div class="about-col">
+            <img src="Images/background-image.png">
+        </div>
+    </div>
+</section>
+
+<!-- "Problem" Section-->
+<section class="campus" id="second-section">
+    <h1>A Modern Problem</h1>
+    <p>The Mental Health of College Students is currently a problem. Results from a report
+    conducted by the <a href="https://healthymindsnetwork.org/" target="_blank"><b>Healthy Minds Network</b></a>, show that efforts need to be
+        taken to improve the mental health of young adults. The icons below represent the rates
+        of depression, anxiety, and eating disorders ( respectively ) among college students.</p>
+
+
+    <div class="row">
+        <div class="campus-col">
+            <img src="Images/37.png">
+            <div class="layer">
+                <h3>Depression <br> ( moderate to severe )</h3>
+            </div>
+        </div>
+        <div class="campus-col">
+            <img src="Images/33.png">
+            <div class="layer">
+                <h3>Anxiety <br> ( moderate to severe )</h3>
+            </div>
+        </div>
+        <div class="campus-col">
+            <img src="Images/28.png">
+            <div class="layer">
+                <h3>Eating Disorder</h3>
+            </div>
+        </div>
+    </div>
+    <p><b>Hover for more information</b></p>
+
+    <p>To answer why so many students and young individuals are suffering from said conditions.
+        It's essential to examine the significant events that have led to the current landscape.</p>
+</section>
+
+<!-- "Pandemic" Section-->
+<section class="testimonials" id="third-section">
+    <h1>Effects of the Pandemic</h1>
+    <p>The COVID-19 pandemic had extremely devastating effects both directly and indirectly.
+        Studies show that the after-effects of the pandemic may be responsible for the current
+        mental landscape of college students.</p>
+
+    <div class="row">
+        <div class="testimonials-col">
+            <div>
+                <h3>Isolation</h3>
+                <p>One of the direct issues arising from the COVID-19 pandemic was the physical restrictions it imposed.
+                    Due to the closure of educational institutions and work, many individuals directly faced isolation
+                    during the pandemic.</p>
+
+            </div>
+        </div>
+        <div class="testimonials-col">
+            <div>
+                <h3>Sleep</h3>
+                <p>Another result of the social restrictions and isolation of the pandemic was interruptions in sleeping
+                patterns. Many students reported that they had difficulties falling asleep and also receiving adequate
+                    amounts of it.</p>
+            </div>
+        </div>
+    </div>
+    <p>However, the COVID-19 pandemic doesn't fully explain why students are <b>currently</b> suffering
+        from the effects of the pandemic. For this, it's essential to look into what's preventing
+    students from receiving help.</p>
+</section>
+
+<!-- "Institutional Barriers" Section-->
+<section class="course" id="fourth-section">
+    <h1>Institutional Barriers</h1>
+        <p>Unfortunately, aside from the pandemic, there are many institutional barriers preventing students
+        from getting the help they need. Studies explain that a large number of students have intentions of
+        receiving help, but institutional barriers may prevent them from doing so.</p>
+    <p><b>*Below are some common institutional barriers</b></p>
+
+    <div class="row">
+        <div class="course-col">
+            <h3>Stigma</h3>
+            <p>Although social pressures such as stigma regarding mental health may be reducing in the modern era,
+                For many, this remains a problem.
+            </p>
+        </div>
+        <div class="course-col">
+            <h3>Funds</h3>
+            <p>For many students, affording therapy may not be a feasible option due to financial struggles.
+            </p>
+        </div>
+        <div class="course-col">
+            <h3>Self-Reliance</h3>
+            <p>Many young individuals may prefer independence and, therefore, may want to tackle mental
+                health challenges by themselves.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- "Modern Solution" Section-->
+<section class="campus" id="fifth-section">
+    <h1>The Modern Solution</h1>
+    <p>Fortunately, current research shows a very promising solution which can aid students.
+
+    <p> One of the most effective solutions that has shown promising results is <b>Psychoeducational Courses</b>.
+    Psychoeducation is content that raises awareness and increases knowledge on topics and resources related
+    to mental health, to enhance wellbeing </p>
+
+    <p>The primary benefits of psychoeducation is that it bypasses many of the institutional barriers discussed above, such as self-reliance.
+        Furthermore, Psychoeducation gives students greater awareness regarding mental health and provides coping strategies.
+        Intuitively, this directly addresses the mentioned barriers, as it not only increases knowledge but also better equips students with
+        strategies to combat stress. While no single particular solution is perfect, psychoeducation is an extremely effective method that shows
+        promising results.</p>
+
+    <p>Click the button below to learn more about psychoeducation</p>
+
+    <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11848240/" class="hero-btn red-btn" target="_blank">LEARN MORE</a>
+</section>
+
+<!-- "Works Cited" Section-->
+
+<section class="cta" id="sixth-section">
+    <h1>Works Cited</h1>
+    <a href="https://docs.google.com/document/d/1BSFPQQ53fB6_iz1RItI2J4Zzb-mUvfMmNgXraIiEpc4/edit?usp=sharing" class="hero-btn" target="_blank">CLICK HERE</a>
+</section>
+
+
+
+<!-- "Footer" Section-->
+<section class="footer">
+    <h4>About This Cite</h4>
+    <p>This website if coded by Debojeet Bhattacharya</p>
+    <div class="icons">
+    </div>
+</section>
+
+
+
+
+<!--        <section class="container">-->
+<!--            <div id="slider">-->
+<!--                <input type="radio" name="slider" id="slide1" checked>-->
+<!--                <input type="radio" name="slider" id="slide2">-->
+<!--                <input type="radio" name="slider" id="slide3"-->
+<!--            </div>-->
+<!--        </section>-->
+</body>
+</html>
